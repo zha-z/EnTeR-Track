@@ -121,9 +121,6 @@ Replace `--config` with the desired model config under `experiments/entertrack`.
 
 
 ## Evaluation
-Download the model weights from [Google Drive](https://drive.google.com/drive/folders/1PS4inLS8bWNCecpYZ0W2fE5-A04DvTcd?usp=sharing) 
-
-Put the downloaded weights on `$PROJECT_ROOT$/output/checkpoints/train/entertrack`
 
 Change the corresponding values of `lib/test/evaluation/local.py` to the actual benchmark saving paths
 
